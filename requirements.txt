@@ -1,0 +1,20 @@
+# Core
+gradio==3.49.0
+PyPDF2==3.0.1
+opencv-python==4.8.1.78
+pytesseract==0.3.10
+gtts==2.3.2
+langdetect==1.0.9
+googletrans==4.0.0rc1
+numpy==1.26.2
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+transformers==4.43.0
+torch==2.2.0
+
+# LangChain
+langchain==0.1.154
+langchain-Community==0.0.206
+
+# Optional (if using HuggingFace pipelines)
+accelerate==0.24.0
